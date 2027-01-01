@@ -1,13 +1,34 @@
-# 💫 About Me:
-Hi! I’m an IT undergraduate with a strong interest in web development, database management, and programming. I’m working on enhancing my skills in languages like C, HTML, CSS, JavaScript, PHP, and Flutter, aiming to reach an intermediate level within the next six months.<br><br>I enjoy creating innovative solutions through technology, whether it's building websites, apps, or working with databases. I have a passion for continuous learning and problem-solving, and I love collaborating on meaningful projects.<br><br>Areas of interest:<br><br>Web development<br>Database design (SQL)<br>Application development<br>Exploring new tech and tools<br>Let’s connect and collaborate!
+# Hi, I'm Iyappan N
 
+I'm a final-year B.Tech Information Technology student at Sri Venkateswara College of Engineering, graduating in 2027. I build backend and full-stack systems with **Java, Spring Boot, Python and React**, mostly around network monitoring and applied machine learning.
 
-## 🌐 Socials:
- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/theiyappan) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@theiyappan) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/theiyappan) 
+[LinkedIn](https://linkedin.com/in/theiyappan) · [Medium](https://medium.com/@theiyappan) · [X](https://x.com/theiyappan)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+## Experience
 
-![](https://github-readme-stats.vercel.app/api?username=theiyappan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=theiyappan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=theiyappan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- **Ashok Leyland**, Part-time Intern (Aug 2025 – Oct 2026). Worked on an end-of-line ECU flashing system for commercial vehicle production, including debugging, timing optimization and J1939 integration.
+- **Zoho Corporation**, Summer Intern (Dec 2025 – Jan 2026). Built OmniView, a desktop SNMP browser, and a network discovery and polling module.
+
+## Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Netmonitor NMS](https://github.com/theiyappan/Netmonitor_NMS) | Discovers SNMP devices on a subnet, polls their interfaces, and shows traffic, topology and alerts on a live dashboard | Java, Spring Boot, React, MySQL, Cassandra |
+| [DASum MeetHub](https://github.com/theiyappan/DASUM_Meethub) | Records or accepts meeting audio, then transcribes it, labels speakers and writes a summary | Python, FastAPI, Spring Boot, React, PyTorch |
+| [OmniView SNMP](https://github.com/theiyappan/OmniView_SNMP) | Desktop browser for SNMP v1, v2c and v3 agents that needs no MIB files | Java, Swing, SNMP4J |
+| [OceanWatch](https://github.com/theiyappan/OceanWatch_Project) | Community reporting and mapping of ocean hazards, with offline support and five languages | React, TypeScript, Supabase, Leaflet |
+| [Road Condition Monitoring](https://github.com/theiyappan/Road_Condition_Management_System) | Detects potholes, cracks and waterlogging in road footage | Python, YOLOv5, OpenCV |
+
+## Skills
+
+- **Languages:** Java, Python, JavaScript, SQL
+- **Frameworks:** Spring Boot, React, Django, FastAPI
+- **Databases:** MySQL, Apache Cassandra
+- **Infrastructure:** Linux, Proxmox VE, LXC, Cloudflare Tunnel, Tailscale
+
+## Highlights
+
+- Published *DASum: An Applied Microservice Architecture for Dialogue-Act-Enhanced Meeting Summarization* in the Journal of Taiyuan University of Technology.
+- Special Mention at Make-a-Thon 6.0, a 24-hour national-level hackathon (April 2025).
+- Vice President of the Association of Information Technologists, SVCE (since August 2026).
+- Run a Proxmox homelab with self-hosted services in isolated LXC containers.
